@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LawMap - สรุปชุดวิชา 41216</title>
+    <style>
+        :root {
+            --primary: #c39b62;
+            --bg-dark: #1e1e24;
+            --bg-light: #f7f5f0;
+            --card-bg: #ffffff;
+            --text-main: #333333;
+            --text-sub: #666666;
+            --accent-red: #b23b3b;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Sarabun', sans-serif; background-color: var(--bg-light); color: var(--text-main); line-height: 1.6; padding: 20px; }
+        .container { max-width: 1000px; margin: 0 auto; background: var(--card-bg); padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        
+        header { text-align: center; margin-bottom: 30px; border-bottom: 2px solid #eaeaea; padding-bottom: 20px; }
+        .badge { background: #fdf6ec; color: var(--primary); padding: 5px 15px; border-radius: 20px; font-size: 14px; font-weight: bold; border: 1px solid #faecd8; }
+        header h1 { font-size: 28px; margin-top: 10px; color: #222; }
+        header p { color: var(--text-sub); font-size: 15px; margin-top: 5px; }
+
+        /* Navigation Buttons Style like LawMap */
+        .nav-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 30px; }
+        .nav-btn { padding: 12px; border: 2px solid var(--primary); background: transparent; color: var(--text-main); font-weight: bold; border-radius: 8px; cursor: pointer; transition: all 0.3s ease; text-align: center; font-size: 14px; }
+        .nav-btn:hover, .nav-btn.active { background: var(--primary); color: white; }
+        .nav-btn.criminal-law { border-color: var(--accent-red); color: var(--accent-red); }
+        .nav-btn.criminal-law:hover, .nav-btn.criminal-law.active { background: var(--accent-red); color: white; }
+
+        /* Content Sections */
+        .section-card { border-left: 5px solid var(--primary); background: #fafafa; padding: 20px; border-radius: 4px 8px 8px 4px; margin-bottom: 25px; }
+        .section-card.urgent { border-left-color: var(--accent-red); }
+        .section-title { font-size: 20px; color: #111; margin-bottom: 15px; display: flex; align-items: center; gap: 10px; }
+        
+        h3 { font-size: 16px; margin: 15px 0 5px 0; color: #444; }
+        p { margin-bottom: 10px; font-size: 15px; }
+        ul { margin-left: 20px; margin-bottom: 15px; font-size: 15px; }
+        li { margin-bottom: 5px; }
+
+        /* Table Design */
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 15px; background: white; }
+        th, td { border: 1px solid #dddddd; text-align: left; padding: 12px; }
+        th { background-color: #f2f2f2; font-weight: bold; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+
+        /* Quiz Activity Section */
+        .quiz-box { background-color: #eef2f7; border-radius: 8px; padding: 20px; margin-top: 30px; border: 1px solid #d0dbe5; }
+        .quiz-title { font-size: 18px; color: #2b579a; margin-bottom: 15px; font-weight: bold; }
+        .q-item { background: white; padding: 15px; border-radius: 6px; margin-bottom: 15px; border: 1px solid #e0e0e0; }
+        .question { font-weight: bold; color: #333; margin-bottom: 8px; }
+        .answer { color: #2e7d32; font-size: 14.5px; background: #f1f8e9; padding: 10px; border-radius: 4px; border-left: 3px solid #4caf50; }
+
+        @media (max-width: 600px) {
+            .nav-groups { grid-template-columns: 1fr; }
+            body { padding: 10px; }
+            .container { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="badge">มสธ. 41216 · กฎหมายอาญา</span>
+        <h1>LawMap — สรุปเนื้อหาเตรียมสอบ</h1>
+        <p>ย่อยหลักเกณฑ์และคำบรรยายเพื่อประสิทธิภาพสูงสุดในการสอบ</p>
+    </header>
+
+    <!-- Navigation Menu like LawMap -->
+    <div class="nav-groups">
+        <button class="nav-btn criminal-law active">ตอนที่ 1.1 ความรู้ทั่วไป</button>
+        <button class="nav-btn" onclick="alert('ฟีเจอร์นี้สำหรับบทถัดไปที่คุณแบงก์จะเพิ่มในอนาคตครับ!')">กลุ่ม 2: พยายาม</button>
+        <button class="nav-btn" onclick="alert('ฟีเจอร์นี้สำหรับบทถัดไปที่คุณแบงก์จะเพิ่มในอนาคตครับ!')">กลุ่ม 3: เหตุยกเว้นโทษ</button>
+        <button class="nav-btn" onclick="alert('ฟีเจอร์นี้สำหรับบทถัดไปที่คุณแบงก์จะเพิ่ม in อนาคตครับ!')">กลุ่ม 4: ตัวการ-ผู้ใช้</button>
+        <button class="nav-btn" onclick="alert('ฟีเจอร์นี้สำหรับบทถัดไปที่คุณแบงก์จะเพิ่มในอนาคตครับ!')">กลุ่ม 5: โทษ-อายุความ</button>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="section-card urgent">
+        <h2 class="section-title">01. บทนำและความสำคัญเชิงยุทธศาสตร์ของกฎหมายอาญา</h2>
+        <p><strong>กฎหมายอาญา (Criminal Law)</strong> คือเครื่องมือทางนโยบายของรัฐในการรักษาความสงบเรียบร้อยและคุ้มครองส่วนได้เสียของสังคม (Social Interests) แยกออกเป็น 2 มิติดังนี้:</p>
+        <ul>
+            <li><strong>นัยอย่างแคบ (Substantive Criminal Law):</strong> คือ "กฎหมายอาญาสารบัญญัติ" บัญญัติว่าการกระทำหรือการงดเว้นการกระทำใดเป็นความผิด และกำหนดโทษที่จะลงแก่ผู้กระทำความผิด</li>
+            <li><strong>นัยอย่างกว้าง (Administration of Criminal Justice):</strong> คือ "กระบวนการยุติธรรมทางอาญา" ครอบคลุมตั้งแต่การสืบสวน สอบสวน การฟ้องร้อง การพิจารณาพิพากษา ไปจนถึงการบังคับโทษของกรมราชทัณฑ์</li>
+        </ul>
+        <h3>องค์ประกอบที่เป็นหัวใจของการศึกษากฎหมายอาญา:</h3>
+        <p>1. <strong>การกระทำ (Action):</strong> การเคลื่อนไหวร่างกายโดยรู้สำนึก หรือการงดเว้นการกระทำในกรณีที่มีหน้าที่ต้องกระทำตามที่กฎหมายบัญญัติ</p>
+        <p>2. <strong>สภาวะจิตใจที่เป็นมูลฐานแห่งความผิด (Mental State):</strong> ความรับผิดจะเกิดขึ้นเมื่อมีเจตนา (Intent) หรือประมาท (Negligence) ในกรณีที่กฎหมายกำหนด</p>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="section-card">
+        <h2 class="section-title">02. การวิเคราะห์ระบบกฎหมายอาญา: Common Law vs. Civil Law</h2>
+        <h3>2.1 ระบบคอมมอนลอว์ (Common Law)</h3>
+        <p>ยึดถือบรรทัดฐานจากคำพิพากษาของศาล (Precedent) เป็นสำคัญ มีโครงสร้าง 3 ส่วนหลัก:</p>
+        <ul>
+            <li><strong>Rules (บทบัญญัติเป็นรายความผิด):</strong> ข้อกำหนดความผิดแต่ละฐานและกำหนดโทษ (มีจำนวนมากที่สุด)</li>
+            <li><strong>Doctrines (หลักทั่วไป):</strong> หลักการที่มีความหมายกว้างกว่า Rules เช่น หลักเรื่องความวิกลจริต การพยายามกระทำความผิด หรือตัวการและผู้สนับสนุน</li>
+            <li><strong>Principles (หลักพื้นฐาน):</strong> หัวใจสำคัญที่มีความหมายกว้างที่สุด ประกอบด้วยหลัก 7 ประการ นำมาสู่แนวคิด "No crime, no punishment without law"</li>
+        </ul>
+        <h3>2.2 ระบบซีวิลลอว์ (Civil Law)</h3>
+        <p>ยึดถือประมวลกฎหมายที่บัญญัติเป็นลายลักษณ์อักษร (Statute/Code) เป็นหลัก ยึดถือหลักการ <em>"Nullum crimen, nulla poena sine lege"</em> (ไม่มีความผิดและไม่มีโทษหากไม่มีกฎหมายกำหนดไว้) ศาลไม่สามารถสร้างความผิดใหม่ขึ้นเองได้ และต้องตีความตามถ้อยคำในตัวบทอย่างเคร่งครัด</p>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="section-card">
+        <h2 class="section-title">03. วัตถุประสงค์และข้อจำกัดอำนาจในการลงโทษของรัฐ</h2>
+        <p>รัฐใช้อำนาจในการลงโทษผ่านฐานความคิด 3 ประการคือ <strong>หลักความยุติธรรม, หลักการป้องกันสังคม และหลักผสม</strong> (ผสมผสานระหว่างการตอบแทนความผิดและการแก้ไขฟื้นฟู)</p>
+        <h3>⚠️ ข้อจำกัดอำนาจของรัฐที่มักออกข้อสอบ (4 ประการ):</h3>
+        <ul>
+            <li>1. การลงโทษต้องเป็นไปตามที่กฎหมายบัญญัติไว้เท่านั้น</li>
+            <li>2. รัฐจะลงโทษเกินกว่าอัตราโทษขั้นสูงที่กฎหมายกำหนดไว้ไม่ได้</li>
+            <li>3. รัฐจะลงโทษน้อยกว่าอัตราโทษขั้นต่ำที่กฎหมายกำหนดไว้ไม่ได้ (เว้นแต่จะมีเหตุบรรเทาโทษหรือข้อยกเว้น)</li>
+            <li>4. การใช้ดุลพินิจของศาลในการกำหนดโทษต้องอยู่ภายใต้กรอบของอัตราโทษขั้นต่ำและขั้นสูงที่กฎหมายระบุ</li>
+        </ul>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="section-card">
+        <h2 class="section-title">04. ทฤษฎีรากฐานและการลงโทษในกฎหมายอาญา</h2>
+        <ul>
+            <li><strong>ทฤษฎีเด็ดขาด (Absolute Theory):</strong> มองว่าการลงโทษคือ "ผลที่หลีกเลี่ยงไม่ได้" มุ่งเน้นการตอบแทน (Retributive) "ตาต่อตา ฟันต่อฟัน" ไม่คำนึงถึงประโยชน์ในอนาคต</li>
+            <li><strong>ทฤษฎีเงื่อนไข (Relative Theory):</strong> มองว่าการลงโทษต้องมีวัตถุประสงค์เพื่ออนาคต คือการป้องกัน (Deterrence) และการแก้ไขฟื้นฟู (Rehabilitation)</li>
+            <li><strong>การลงโทษตามบุคลิกภาพ (Individualization of Punishment):</strong> ใช้ดุลพินิจกำหนดโทษให้เหมาะกับรายบุคคล ทฤษฎีนี้วิจารณ์ว่าการจำคุกระยะสั้นมักไม่ได้ผล เพราะทำให้เรือนจำเป็น "โรงเรียนสอนอาชญากรรม" และสร้างรอยมลทินทางสังคม (Stigma)</li>
+        </ul>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="section-card">
+        <h2 class="section-title">05. การจำแนกประเภทความผิดอาญา (Classification of Offenses)</h2>
+        <p>1. <strong>ตามความหนักเบาของโทษ:</strong> ความผิดลหุโทษ (จำคุกไม่เกิน 1 เดือน/ปรับไม่เกิน 1 หมื่นบาท) vs. ความผิดอาญาสามัญ</p>
+        <p>2. <strong>ตามผลของการกระทำ:</strong>
+            <br>&nbsp;&nbsp;&nbsp;&nbsp;• ความผิดที่ต้องมีผลปรากฏ (Result-based): เช่น ฆ่าคนตาย (ต้องมีความตายเกิดขึ้น)
+            <br>&nbsp;&nbsp;&nbsp;&nbsp;• ความผิดที่ไม่ต้องมีผลปรากฏ หรือ ความผิดอาญาสำเร็จในตัวเอง (Action-based): เช่น ความผิดฐานเบิกความเท็จ
+        </p>
+        <p>3. <strong>ตามลักษณะเจตนา:</strong> เจตนา, ประมาท และความผิดที่ไม่ต้องมีเจตนา (Strict Liability)</p>
+        <p>4. <strong>ตามศีลธรรม:</strong> Mala in se (ผิดในตัวเอง/ผิดศีลธรรมชัดเจน) vs. Mala prohibita (ผิดเพราะกฎหมายห้าม)</p>
+        <p>5. <strong>ตามผู้เสียหาย:</strong> ความผิดต่อแผ่นดิน vs. ความผิดอันยอมความได้ (ความผิดต่อส่วนตัว)</p>
+        <p>6. <strong>ตามลักษณะอันตรายต่อสังคม (13 ประเภทตาม ป.อ.):</strong> ความมั่นคง, การปกครอง, การยุติธรรม, ศาสนา, ความสงบสุข, ภยันตรายต่อประชาชน, การปลอม/แปลง, การค้า, เพศ, ชีวิต/ร่างกาย, เสรีภาพ/ชื่อเสียง, ทรัพย์, และศพ</p>
+    </div>
+
+    <!-- Section 6: Table Section -->
+    <div class="section-card">
+        <h2 class="section-title">06. การวิเคราะห์เปรียบเทียบ: กฎหมายอาญา vs. กฎหมายแพ่ง</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>มิติการเปรียบเทียบ</th>
+                    <th>กฎหมายอาญา</th>
+                    <th>กฎหมายแพ่ง</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>คู่กรณีหลัก</strong></td>
+                    <td>รัฐ กับ เอกชน (ผู้กระทำผิด)</td>
+                    <td>เอกชน กับ เอกชน</td>
+                </tr>
+                <tr>
+                    <td><strong>วัตถุประสงค์</strong></td>
+                    <td>เพื่อลงโทษและรักษาความสงบสุขของสังคม</td>
+                    <td>เพื่อชดเชยค่าเสียหาย/คืนสู่สถานะเดิม</td>
+                </tr>
+                <tr>
+                    <td><strong>การตีความ</strong></td>
+                    <td>เคร่งครัด (Strict) ห้ามใช้การเทียบเคียงกฎหมาย (Analogy) เพื่อลงโทษ</td>
+                    <td>ตามเจตนารมณ์ หรืออาศัยจารีตประเพณีเทียบเคียงได้</td>
+                </tr>
+                <tr>
+                    <td><strong>สภาพบังคับ</strong></td>
+                    <td>โทษ 5 ประการ: ประหารชีวิต, จำคุก, กักขัง, ปรับ, ริบทรัพย์สิน</td>
+                    <td>การคืนทรัพย์, ใช้ค่าสินไหมทดแทน, การจัดการตามสิทธิ</td>
+                </tr>
+            </tbody>
+        </table>
+        <p style="color: var(--accent-red); font-weight: bold;">⚠️ ข้อควรระวัง: การกระทำอย่างเดียวอาจเป็นได้ทั้งความผิดอาญาและละเมิดในทางแพ่ง (เช่น การลักทรัพย์) ซึ่งต้องพิจารณาแยกกระบวนการกันตามหลักเกณฑ์ของกฎหมายแต่ละสาขา</p>
+    </div>
+
+    <!-- Quiz Activities Section -->
+    <div class="quiz-box">
+        <div class="quiz-title">📝 กิจกรรมทดสอบความรู้ท้ายหน่วย</div>
+        
+        <div class="q-item">
+            <div class="question">กิจกรรม 1.1.1 กฎหมายอาญามีความหมายอย่างไร มีกี่ระบบ และแต่ละระบบมีความคิดในทางกฎหมายอย่างไร</div>
+            <div class="answer"><strong>ตอบ:</strong> กฎหมายอาญาจัดอยู่ในสาขากฎหมายมหาชน เป็นกฎหมายที่เกี่ยวกับการกระทำความผิดและกำหนดโทษที่จะลงแก่ผู้ที่กระทำความผิดนั้น มี 2 ระบบคือ ระบบซีวิลลอว์ (ใช้ประมวลกฎหมาย บัญญัติลายลักษณ์อักษรเป็นหลัก คำพิพากษาศาลสร้างความผิดใหม่ไม่ได้) และระบบคอมมอนลอว์ (ใช้บรรทัดฐานจากคำพิพากษาของศาลมาเปรียบเทียบกับคดีที่เกิดขึ้น)</div>
+        </div>
+
+        <div class="q-item">
+            <div class="question">กิจกรรม 1.1.2 (1) กฎหมายอาญามีความมุ่งหมายอย่างไร และวิธีการใดให้บรรลุถึงความมุ่งหมายนั้น</div>
+            <div class="answer"><strong>ตอบ:</strong> มีความมุ่งหมายในอันที่จะคุ้มครองประโยชน์ของส่วนรวมให้พ้นจากการประทุษร้าย โดยอาศัยการลงโทษเป็นมาตรการสำคัญ</div>
+        </div>
+
+        <div class="q-item">
+            <div class="question">กิจกรรม 1.1.2 (2) รัฐมีเหตุผลประการใดในการใช้อำนาจลงโทษผู้กระทำความผิด</div>
+            <div class="answer"><strong>ตอบ:</strong> มี 3 ประการ คือ 1) หลักความยุติธรรม 2) หลักป้องกันสังคม 3) หลักผสมระหว่างหลักความยุติธรรมและหลักป้องกันสังคม</div>
+        </div>
+
+        <div class="q-item">
+            <div class="question">กิจกรรม 1.1.2 (3) ข้อจำกัดอำนาจในการลงโทษของรัฐมีอย่างไร</div>
+            <div class="answer"><strong>ตอบ:</strong> 1) โทษต้องเป็นไปตามกฎหมาย 2) ลงโทษเกินอัตราโทษขั้นสูงไม่ได้ 3) ลงโทษน้อยกว่าอัตราโทษขั้นต่ำไม่ได้ (เว้นแต่มีเหตุลดโทษตามกฎหมาย) 4) รัฐมีอำนาจลงโทษได้ตามกรอบระหว่างโทษขั้นต่ำและขั้นสูงที่ระบุไว้</div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
